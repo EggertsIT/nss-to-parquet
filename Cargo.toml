@@ -7,7 +7,7 @@ license = "BUSL-1.1"
 [dependencies]
 anyhow = "1.0"
 arrow-array = "58.1"
-arrow-schema = "58.1"
+arrow-schema = "58.3"
 axum = "0.8"
 chrono = { version = "0.4.44", features = ["clock", "serde"] }
 clap = { version = "4.6", features = ["derive"] }
